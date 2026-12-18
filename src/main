@@ -1,0 +1,16 @@
+if __name__ == '__main__':
+    from src.config import load_config
+    from src.financial_model import FinancialModel
+    from src.reporting_tool import ReportingTool
+    from src.data_handler import DataHandler
+
+    config = load_config('config.yaml')
+    data_handler = DataHandler(config)
+    financial_model = FinancialModel(config)
+    reporting_tool = ReportingTool(config)
+
+    # Example usage
+    data = data_handler.load_data('examples/example_input.csv')
+    results = financial_model.run_simulation(data)
+    report = reporting_tool.generate_report(results)
+    reporting_tool.save_report(report, 'examples/example_output.csv')

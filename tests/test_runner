@@ -1,0 +1,14 @@
+import unittest
+
+from src.financial_model import FinancialModel
+
+
+class TestFinancialModel(unittest.TestCase):
+    def setUp(self):
+        self.model = FinancialModel()
+
+    def test_model_initialization(self):
+        self.assertIsNotNone(self.model)
+
+if __name__ == '__main__':
+    unittest.main()

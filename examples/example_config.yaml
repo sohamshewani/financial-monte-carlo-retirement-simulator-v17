@@ -1,0 +1,9 @@
+financial_model:
+  initial_investment: 100000
+  years_to_retirement: 30
+  annual_contribution: 20000
+tax_loss_harvesting:
+  enabled: true
+  threshold: 0.15
+reporting:
+  output_path: output.csv
